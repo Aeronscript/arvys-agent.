@@ -1,0 +1,6 @@
+HTTP/2 200 
+npm:0
+HTTP/2 404 
+gf:0
+/usr/bin/apt-get
+ModuleNotFoundError: No module named 'PIL'

@@ -1,0 +1,8 @@
+    101      74 /opt/render/project/src/node_modules/@opencode/cli-linux-x64/bin/opencode serve --hostname 127.0.0.1 --port 3001
+    193     101 /opt/render/.cache/opencode/bin/opencode-pty/0.5.2-bc9cb0fa0ebb4e56/opencode-pty daemon --runtime-dir /opt/render/.local/state/opencode/pty --name b74b04a5-c960-4e61-83b4-084a3ff12a0f
+    269     193 /usr/bin/bash -c export HOME=/opt/render; export PATH="$HOME/.local/bin:$PATH"; browse status 2>&1
+    272     193 /usr/bin/bash -c export HOME=/opt/render; "$HOME/.local/bin/browse" --help 2>&1 | sed -n '1,240p'
+    276     269 browse status
+    277     193 /usr/bin/bash -c ps -eo pid,ppid,cmd | grep -E '[o]pencode|[b]rowse' | sed -n '1,200p'; printf '%s\n' '--- ports browse ---'; ss -ltnp 2>/dev/null | grep -E '1998[89]|1999[0-7]' || true
+    279     272 /opt/render/.local/bin/browse --help
+--- ports browse ---

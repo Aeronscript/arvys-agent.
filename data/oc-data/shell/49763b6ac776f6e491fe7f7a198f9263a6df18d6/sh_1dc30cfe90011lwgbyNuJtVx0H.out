@@ -1,0 +1,5 @@
+HOME=/opt/render
+browse: absent
+---
+total 20
+-rw-r--r-- 1 render render 20151 Nov 14 22:24 browse-install.sh

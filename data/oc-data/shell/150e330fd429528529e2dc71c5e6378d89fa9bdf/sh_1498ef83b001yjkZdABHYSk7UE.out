@@ -1,0 +1,6 @@
+26:const UPSTREAM_HOST = "127.0.0.1";
+27:const UPSTREAM_PORT = parseInt(process.env.OC_PORT || "3001", 10);
+29:const ROOT = __dirname;
+35:const WORKSPACE = path.resolve(process.env.ARVYS_WORKSPACE || path.join(ROOT, "workspace"));
+178:const ASSETS_DIR =
+186:const SHIMS_DIR = SHIMS_CANDIDATES.find((p) => fs.existsSync(path.join(p, "bridge.js"))) || SHIMS_CANDIDATES[0];

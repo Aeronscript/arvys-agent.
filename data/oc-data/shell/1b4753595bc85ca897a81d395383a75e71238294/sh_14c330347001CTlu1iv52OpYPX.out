@@ -1,0 +1,12 @@
+=== 1. Bouton Mods dans quota.js (sur le disque) ? ===
+0
+
+=== 2. Servi en PROD ? ===
+0
+
+=== 3. Plugin stats-mod (outil mod_stats) ? ===
+ABSENT (supprimé par le reset de 12:19)
+
+=== 4. git status ===
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh

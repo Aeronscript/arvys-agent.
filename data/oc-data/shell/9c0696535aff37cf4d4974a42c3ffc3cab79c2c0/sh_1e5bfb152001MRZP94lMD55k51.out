@@ -1,0 +1,16 @@
+--- opencode ---
+/opt/render/project/src/node_modules/.bin/opencode
+Error: @opencode/cli's postinstall script was not run.
+
+This occurs when installation scripts are disabled.
+Run the package postinstall script or reinstall with scripts enabled.
+--- plugins chargés ---
+Error: @opencode/cli's postinstall script was not run.
+
+This occurs when installation scripts are disabled.
+Run the package postinstall script or reinstall with scripts enabled.
+--- plugins intégrés ---
+Error: @opencode/cli's postinstall script was not run.
+
+This occurs when installation scripts are disabled.
+Run the package postinstall script or reinstall with scripts enabled.

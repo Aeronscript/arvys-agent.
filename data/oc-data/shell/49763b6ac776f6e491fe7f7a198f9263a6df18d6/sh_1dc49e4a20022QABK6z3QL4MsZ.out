@@ -1,0 +1,27 @@
+total 44
+drwxrwxrwt 1 render render 4096 Nov 14 22:55 .
+drwxr-xr-x 1 root   root   4096 Nov 14 22:55 ..
+-r--r--r-- 1 render render  466 Nov 14 22:55 .bash_profile
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 .cache
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 .config
+drwxr-xr-x 4 render render 4096 Nov 14 22:55 .local
+-rw-r--r-- 1 render render 3530 Nov 14 22:55 .ssh_env
+drwxr-xr-x 1 render render 4096 Nov 14 21:17 project
+--- .local ---
+total 20
+drwxr-xr-x 4 render render 4096 Nov 14 22:55 .
+drwxrwxrwt 1 render render 4096 Nov 14 22:55 ..
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 share
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 state
+--- .config/opencode ---
+total 28
+drwxr-xr-x 2 render render 4096 Nov 14 22:55 .
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 ..
+-rw-r--r-- 1 render render 1365 Nov 14 22:55 arvys-devices.json
+-rw-r--r-- 1 render render   56 Nov 14 22:55 arvys-setup-code.json
+-rw-r--r-- 1 render render  107 Nov 14 22:55 gateway-quota-r20261103.json
+-rw-r--r-- 1 render render  108 Nov 14 22:55 gateway-quota.json
+-rw-r--r-- 1 render render  312 Nov 14 22:55 opencode.json
+--- disk ---
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         387G  318G   70G  83% /

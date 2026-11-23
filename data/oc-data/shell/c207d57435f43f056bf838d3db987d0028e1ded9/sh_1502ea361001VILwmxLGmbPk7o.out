@@ -1,0 +1,7 @@
+200
+node: v24.21.0
+npm: 11.19.0
+uid=1000(render) gid=1000(render) groups=1000(render)
+/usr/bin/apt-get
+ls: cannot access '/usr/lib/chromium*': No such file or directory
+ls: cannot access '/opt/google': No such file or directory

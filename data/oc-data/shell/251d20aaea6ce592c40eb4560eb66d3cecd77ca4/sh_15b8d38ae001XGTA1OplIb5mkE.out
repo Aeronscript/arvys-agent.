@@ -1,0 +1,60 @@
+#!/usr/bin/env node
+/**
+ * Arvys Connect — connecteur appareil Android pour Arvys Code.
+ * S'exécute dans Termux : relie l'appareil (termux-*, intent, shizuku, fichiers)
+ * à l'agent Arvys via le relais sécurisé du gateway (long-poll sortant, aucune
+ * ouverture de port, aucune permission réseau entrante).
+ *
+ * Utilisation :
+ *   node arvys-connect.js pair <code> [nom]   # une fois, code affiché sur /device
+ *   node arvys-connect.js start               # boucle de service
+ *   node arvys-connect.js allow <feature> on|off
+ *       features : files, media, intents, sms_calls, shell, shizuku
+ *   node arvys-connect.js status
+ *
+ * Sécurité (défauts sûrs) : files/media/intents ON, sms_calls/shell/shizuku OFF.
+ * Aucun SMS, appel, désinstallation ou réglage système sans activation explicite
+ * par l'utilisateur (`allow ... on`), conformément à la checklist de sécurité.
+ */
+"use strict";
+const { execFile } = require("node:child_process");
+const fs = require("node:fs");
+const os = require("node:os");
+const path = require("node:path");
+
+const DEFAULT_SERVER = "https://arvyscode.onrender.com";
+const HOME_DIR = path.join(os.homedir(), ".arvys-connect");
+const TOKEN_FILE = path.join(HOME_DIR, "token");
+const CONF_FILE = path.join(HOME_DIR, "config.json");
+const MAX_OUTPUT = 120 * 1024;
+
+const DEFAULT_CONF = { server: DEFAULT_SERVER, files: true, media: true, intents: true, sms_calls: false, shell: false, shizuku: false };
+
+function loadConf() {
+  try { return { ...DEFAULT_CONF, ...JSON.parse(fs.readFileSync(CONF_FILE, "utf8")) }; }
+  catch (e) { return { ...DEFAULT_CONF }; }
+}
+function saveConf(c) {
+  fs.mkdirSync(HOME_DIR, { recursive: true });
+  fs.writeFileSync(CONF_FILE, JSON.stringify(c, null, 2));
+}
+function loadToken() {
+  try { return fs.readFileSync(TOKEN_FILE, "utf8").trim(); } catch (e) { return null; }
+}
+function log(...a) { console.log(new Date().toISOString().slice(11, 19), "[arvys-connect]", ...a); }
+
+async function api(server, route, body, token) {
+  const headers = { "Content-Type": "application/json" };
+  if (token) headers.Authorization = "Bearer " + token;
+  const r = await fetch(server + route, { method: body ? "POST" : "GET", headers, body: body ? JSON.stringify(body) : undefined });
+  return { status: r.status, json: await r.json().catch(() => ({})) };
+}
+
+function run(cmd, args, timeoutMs) {
+  return new Promise((resolve) => {
+    execFile(cmd, args || [], { timeout: timeoutMs || 30000, maxBuffer: MAX_OUTPUT * 4, encoding: "utf8" }, (err, stdout, stderr) => {
+      resolve({ ok: !err, output: String(stdout || "").slice(0, MAX_OUTPUT), error: err ? (String(stderr || err.message) || "échec").slice(0, 2000) : undefined, code: err ? (err.code ?? 1) : 0 });
+    });
+  });
+}
+

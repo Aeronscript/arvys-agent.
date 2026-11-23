@@ -1,0 +1,5 @@
+/usr/bin/bash: line 1: /opt/render/.cache/puppeteer/chrome/linux-155.0.8059.79/chrome-linux64/chrome: Permission denied
+ls: cannot access '/tmp/affiche.png': No such file or directory
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/affiche.png'

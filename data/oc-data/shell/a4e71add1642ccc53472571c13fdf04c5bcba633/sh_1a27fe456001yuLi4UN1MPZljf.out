@@ -1,0 +1,9 @@
+./android-app/app/src/main/AndroidManifest.xml:9:    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+./android-app/app/src/main/java/com/arvyscode/app/AssistantSession.java:711:                        WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
+./shims/pwa.js:231:      ".arvys-help-back-btn:hover { background:var(--v2-overlay-simple-overlay-hover,rgba(255,255,255,0.06));border-color:var(--v2-border-border-strong,#3b3f54) }",
+./shims/pwa.js:240:      ".arvys-help-action-btn:hover { background:var(--v2-overlay-simple-overlay-hover,#1f2231);color:#ffffff }",
+./shims/pwa.js:243:      ".arvys-help-icon-btn:hover { background:var(--v2-overlay-simple-overlay-hover,rgba(255,255,255,0.06));color:var(--v2-text-text-base,#ffffff) }",
+./shims/pwa.js:269:      "#arvys-confirm-modal { position:fixed;inset:0;z-index:9999999;display:flex;align-items:center;justify-content:center;background:var(--v2-overlay-simple-overlay-scrim,rgba(0,0,0,0.72));opacity:0;pointer-events:none;visibility:hidden;transition:opacity .18s ease, visibility 0s linear .18s;padding:16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif }",
+./shims/pwa.js:271:      ".arvys-confirm-box { width:min(92vw,410px);background:var(--v2-background-bg-layer-01,#111219);border:1px solid var(--v2-border-border-base,#232635);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--v2-elevation-overlay,0 20px 48px rgba(0,0,0,0.8));color:var(--v2-text-text-base,#ffffff) }",
+./shims/pwa.js:277:      ".arvys-confirm-cancel:hover { background:var(--v2-overlay-simple-overlay-hover,#1f2231) }",
+./shims/pwa.js:472:    // Bouton APK : navigation RÉELLE vers /download (ferme l'overlay d'abord,

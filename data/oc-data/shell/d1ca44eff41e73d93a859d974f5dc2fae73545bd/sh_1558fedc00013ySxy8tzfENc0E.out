@@ -1,0 +1,8 @@
+total 154196
+drwxr-xr-x 3 render render      4096 Oct 19 19:06 .
+drwxr-xr-x 3 render render      4096 Oct 19 19:06 ..
+-rw-r--r-- 1 render render       248 Oct 13 02:02 ABOUT
+drwxr-xr-x 2 render render      4096 Oct 19 19:06 MEIPreload
+-rw-r--r-- 1 render render 157876224 Oct 19 19:06 chrome
+/dev/root on /opt/render-ssh type ext4 (rw,relatime,discard,errors=remount-ro,commit=30)
+tmpfs on /opt/render-ssh/etc/ssh type tmpfs (ro,relatime,size=30778748k,inode64,noswap)

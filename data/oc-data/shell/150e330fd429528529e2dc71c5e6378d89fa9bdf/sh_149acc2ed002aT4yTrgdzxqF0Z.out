@@ -1,0 +1,20 @@
+            log("[arvys] le workspace ne démarre pas — repli sur ROOT (compatibilité)");
+            spawnAgent(ROOT, true);
+          },
+        });
+      });
+      spawnAgent(WORKSPACE, false);
+    }
+    const gw = GW_CANDIDATES.find((p) => { try { return fs.existsSync(p); } catch (e) { return false; } });
+    if (!gw) {
+      log(`[gateway] script introuvable — candidats : ${GW_CANDIDATES.join(" | ")}`);
+    } else {
+      portBusy(GATEWAY_PORT).then((busy) => {
+        if (busy) log(`[gateway] :${GATEWAY_PORT} déjà occupé — pas de spawn (mode preview)`);
+        else keepAlive("gateway", process.execPath, [gw], { cwd: ROOT });
+      });
+    }
+    upstreamConnect(); // connexion SSE persistante pour le bridge long-polling
+  });
+});
+

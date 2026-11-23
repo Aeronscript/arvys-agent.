@@ -1,0 +1,9 @@
+=== Qui relance le cœur ? (père de 93) ===
+    PID    PPID CMD
+     93      92 node proxy-core.js
+    PID    PPID CMD
+     92       1 bun run start
+
+=== Existe-t-il une boucle de supervision ? ===
+render         1  0.0  0.0   4360  3120 ?        Ss   12:20   0:00 bash /home/render/graceful-shell-command.sh bun run start
+render        92  0.0  0.0 1137824 3456 ?        S    12:20   0:00 bun run start

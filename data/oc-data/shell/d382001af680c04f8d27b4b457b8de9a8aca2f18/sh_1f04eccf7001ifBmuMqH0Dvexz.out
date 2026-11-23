@@ -1,0 +1,10 @@
+[0m
+[0;2mInstalling [0mbrowse [0;2mversion: [0m0.1.5 [0;2m(stable)[0m[0m
+#=#=#                                                                                                                                                    0.3%####                                                                       6.1%##############                                                            19.9%#############################################                             63.0%######################################################################## 100.0%
+[0m
+[0;2mRun [0m/opt/render/.local/bin/browse install [0;2mto add browse to your agents and pair it with your browser.[0m[0m
+--- binaire installé ---
+-rwxr-xr-x 1 render render 7238496 Oct 26  1985 /opt/render/.local/bin/browse
+0.1.5
+--- aide install ---
+browse: Unknown option --help for install. Run `browse --help`.

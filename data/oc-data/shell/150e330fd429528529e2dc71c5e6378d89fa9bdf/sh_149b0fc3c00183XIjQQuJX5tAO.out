@@ -1,0 +1,8 @@
+--- après nettoyage ---
+74 11:32 node proxy-core.js
+414 11:44 /usr/bin/bash -c
+415 11:44 node proxy-core.js
+--- prod ---
+HTTP 200
+--- agent :3001 (ma session) ---
+HTTP 200

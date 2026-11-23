@@ -1,0 +1,10 @@
+=== Cœur de prod (PID 74, démarré 11:32) ===
+     74 Sat Oct 17 11:32:09 2026 node proxy-core.js
+
+=== mods.js présent dans le HTML de prod ? ===
+<script src="/__proxy/bridge.js"
+<script src="/__proxy/pwa.js"
+<script src="/__proxy/quota.js"
+
+=== route /__proxy/mods.js sur prod ? ===
+HTTP 200 — type text/html — 7780 octets

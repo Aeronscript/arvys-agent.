@@ -1,0 +1,4 @@
+[proxy 2026-10-17T11:46:42.801Z] ARVYS CORE prêt sur 127.0.0.1:10051 (LAN: http://10.31.242.150:10051) -> ARVYS 127.0.0.1:3001 | passerelle :3002 | assets /opt/render/project/src/arvys-assets
+[persist] désactivé (ARVYS_SNAP_REPO / ARVYS_SNAP_TOKEN absents)
+[proxy 2026-10-17T11:46:42.897Z] [arvys] :3001 déjà occupé — pas de spawn (mode preview)
+[proxy 2026-10-17T11:46:42.897Z] [gateway] :3002 déjà occupé — pas de spawn (mode preview)

@@ -1,0 +1,19 @@
+=== Fin de quota.js (mon point d'ancrage) ===
+  function start() {
+    try { mount(); } catch (e) { }
+    refresh();
+    setInterval(refresh, POLL_MS);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") refresh();
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+})();
+
+=== Le service worker sw.js met-il en cache /__proxy/ ? ===
+26:  caches.keys().catch(function(){return []}).then(function(keys){
+27:    return Promise.all(keys.map(function(k){return caches.delete(k).catch(function(){})}));

@@ -1,0 +1,7 @@
+render        74  0.2  0.2 9885392 94756 ?       Sl   11:32   0:02 node proxy-core.js
+render        97  2.7  0.9 11857240 300312 ?     Rl   11:32   0:26 /opt/render/project/src/node_modules/@opencode/cli-linux-x64/bin/opencode serve --hostname 127.0.0.1 --port 3001
+render       414  0.0  0.0   4364  1708 ?        S    11:44   0:00 /usr/bin/bash -c cd /opt/render/project/src && PORT=10050 PROXY_CORE_PORT=10050 ARVYS_LAN=0 node proxy-core.js > /tmp/opencode/core-test.log 2>&1 & sleep 4 echo "=== log ==="; cat /tmp/opencode/core-test.log
+render       415  0.1  0.2 1484644 65396 ?       Sl   11:44   0:00 node proxy-core.js
+render       500  0.2  0.2 9876000 64696 ?       Sl   11:46   0:00 node proxy-core.js
+--- port 10000 ---
+prod HTTP 200

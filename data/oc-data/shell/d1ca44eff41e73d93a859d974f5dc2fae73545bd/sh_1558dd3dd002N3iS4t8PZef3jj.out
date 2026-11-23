@@ -1,0 +1,121 @@
+    margin-bottom: 30px;
+  }
+
+  .intro {
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: center;
+    color: #6B3A50;
+    max-width: 820px;
+    margin-bottom: 54px;
+  }
+  .intro strong { color: #3A0E22; font-weight: 600; }
+
+  /* ---- date / heure ---- */
+  .datetime {
+    display: flex;
+    gap: 34px;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 54px;
+  }
+  .card {
+    flex: 1;
+    max-width: 420px;
+    background: #FFFFFF;
+    border: 2px solid rgba(225, 19, 107, 0.35);
+    border-radius: 22px;
+    padding: 30px 20px 28px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(225, 19, 107, 0.08);
+  }
+  .card .label {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #E1136B;
+    margin-bottom: 12px;
+  }
+  .card .value {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    font-size: 37px;
+    line-height: 1.2;
+    color: #3A0E22;
+  }
+  .card .value small { display: block; font-size: 27px; color: #6B3A50; margin-top: 4px; font-family: 'Poppins', sans-serif; font-weight: 500; }
+
+  /* ---- consigne rose ---- */
+  .rule {
+    width: 100%;
+    background: linear-gradient(135deg, #E1136B 0%, #C20E59 100%);
+    border-radius: 26px;
+    padding: 40px 50px 42px;
+    text-align: center;
+    box-shadow: 0 16px 40px rgba(225, 19, 107, 0.28);
+    margin-bottom: 50px;
+  }
+  .rule h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+  }
+  .chips { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+  .chip {
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    color: #FFFFFF;
+    font-size: 23px;
+    font-weight: 500;
+    padding: 10px 24px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  /* ---- pied ---- */
+  .footer { text-align: center; margin-top: auto; }
+  .footer .line {
+    width: 120px;
+    height: 3px;
+    background: #E1136B;
+    margin: 0 auto 22px;
+    border-radius: 2px;
+  }
+  .footer p {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #6B3A50;
+  }
+</style>
+</head>
+<body>
+
+  <div class="deco-circle one"></div>
+  <div class="deco-circle two"></div>
+
+  <div class="content">
+
+    <div class="school">
+      <i></i>
+      <span>Lycée Yeelen</span>
+      <i></i>
+    </div>
+
+    <!-- Ruban rose -->
+    <svg class="ribbon" width="170" height="238" viewBox="0 0 200 280" aria-label="Ruban rose">
+      <g fill="none" stroke="#E1136B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M58 262 L96 160 C58 128 44 78 72 46 C92 24 128 30 146 62 C162 92 150 138 112 164"/>
+        <path d="M106 162 L146 262"/>
+      </g>
+    </svg>
+
+    <h1>Octobre <span class="rose">Rose</span></h1>
+
+    <div class="tagline">« Ensemble, pour elles »</div>

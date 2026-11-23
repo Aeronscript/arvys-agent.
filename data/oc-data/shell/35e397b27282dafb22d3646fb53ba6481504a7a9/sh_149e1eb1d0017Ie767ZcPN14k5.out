@@ -1,0 +1,15 @@
+=== MODS_PATH dans proxy-core.js ? ===
+ABSENT — mes éditions ont été perdues
+
+=== mods.js existe-t-il ? ===
+FICHIER ABSENT
+
+=== mtime proxy-core.js ===
+-rw-r--r-- 1 render render 62734 Oct 17 12:19 proxy-core.js
+
+=== état git ===
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh
+
+=== dernier commit ===
+35e397b fix(core): fiabilise l'app au retour — anti-veille + patience upstream + erreurs JSON

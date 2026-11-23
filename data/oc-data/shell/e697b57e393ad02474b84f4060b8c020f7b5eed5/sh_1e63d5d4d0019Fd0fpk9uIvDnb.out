@@ -1,0 +1,12 @@
+--- plateforme ---
+linux x64
+--- binaires présents ---
+node_modules/@opencode/cli-linux-x64/bin:
+total 244816
+-rwxr-xr-x 1 render render 250685616 Nov 14 21:17 opencode
+
+node_modules/@opencode/cli/bin:
+total 4
+-rwxr-xr-x 1 render render 229 Nov 14 21:17 opencode.exe
+--- binaire natif ---
+opencode v2.3.0

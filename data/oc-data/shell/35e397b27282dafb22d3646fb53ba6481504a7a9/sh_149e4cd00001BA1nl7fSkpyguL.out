@@ -1,0 +1,20 @@
+=== Routes statiques génériques dans le cœur ? ===
+192:function readShim(name) {
+195:const BRIDGE_JS = readShim("bridge.js");
+196:const VOICE_JS = readShim("voice.js");
+197:const PTY_SHIM_JS = readShim("pty-shim.js");
+198:const PWA_JS = readShim("pwa.js");
+200:  try { return fs.readFileSync(path.join(ASSETS_DIR, "sw.js"), "utf8"); } catch (e) { return readShim("sw.js"); }
+211:function readPage(name) {
+216:const DOWNLOAD_HTML = readPage("download.html");
+217:const OFFLINE_HTML = readPage("offline.html");
+218:const DESKTOP_BLOCK_HTML = readPage("desktop-block.html");
+843:    res.end(readShim("bridge.js"));
+887:    res.end(readShim("voice.js"));
+892:    res.end(readShim("pty-shim.js"));
+897:    res.end(readShim("pwa.js"));
+902:    res.end(readShim("quota.js"));
+980:    res.end(readPage("download.html"));
+
+=== La balise quota.js est-elle bien dans le HTML de prod ? (preuve d'injection active) ===
+src="/__proxy/quota.js"

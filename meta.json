@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "time": "2026-11-23T17:32:29.781Z",
+  "reason": "interval",
+  "targets": {
+    "oc-data": "/root/.local/share/opencode",
+    "oc-config": "/root/.config/opencode",
+    "workspace": "/root/arvys/workspace"
+  }
+}

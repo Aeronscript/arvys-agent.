@@ -1,0 +1,11 @@
+=== Chronologie des faits ===
+11:35-11:45 : j'ai créé shims/mods.js + 3 éditions proxy-core.js + le plugin
+11:47:38    : commit "fix(core)" par Z User (SANS mes changements)
+12:19      : proxy-core.js réécrit (2026-10-17 12:19:14.00
+            shims/mods.js : SUPPRIMÉ
+12:20       : conteneur redémarré (PID 1 + cœur neufs)
+
+=== Résultat : working tree = HEAD, zéro trace de mes fichiers ===
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh
+0

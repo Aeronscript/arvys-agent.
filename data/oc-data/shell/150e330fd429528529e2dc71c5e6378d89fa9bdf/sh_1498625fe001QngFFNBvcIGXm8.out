@@ -1,0 +1,31 @@
+total 408
+drwxr-xr-x 1 render render   4096 Oct 17 10:48 .
+drwxr-xr-x 1 render render   4096 Oct 16 12:53 ..
+drwxr-xr-x 8 render render   4096 Oct 16 12:52 .git
+-rw-r--r-- 1 render render    504 Oct 16 12:52 .gitignore
+drwxr-xr-x 7 render render   4096 Oct 16 12:53 .next
+drwxr-xr-x 2 render render   4096 Oct 16 12:52 .zscripts
+-rw-r--r-- 1 render render  11617 Oct 16 12:52 README.md
+drwxr-xr-x 2 render render   4096 Oct 16 12:52 apk
+drwxr-xr-x 3 render render   4096 Oct 16 12:52 arvys-assets
+-rw-r--r-- 1 render render   8966 Oct 16 12:52 arvys-brand-logos.js
+drwxr-xr-x 6 render render   4096 Oct 16 12:52 arvys-cloud
+-rw-r--r-- 1 render render  24052 Oct 16 12:52 bun.lock
+drwxr-xr-x 2 render render   4096 Oct 16 12:52 config
+drwxr-xr-x 3 render render   4096 Oct 16 12:52 docs
+drwxr-xr-x 2 render render   4096 Oct 16 12:52 gateway
+-rw-r--r-- 1 render render    288 Oct 16 12:52 next-env.d.ts
+-rw-r--r-- 1 render render    174 Oct 16 12:52 next.config.ts
+drwxr-xr-x 1 render render   4096 Oct 17 10:59 node_modules
+-rw-r--r-- 1 render render 189810 Oct 17 11:01 package-lock.json
+-rw-r--r-- 1 render render    653 Oct 17 10:59 package.json
+-rw-r--r-- 1 render render  12944 Oct 16 12:52 persistence.js
+-rw-r--r-- 1 render render  59571 Oct 16 12:52 proxy-core.js
+drwxr-xr-x 2 render render   4096 Oct 16 12:52 scripts
+drwxr-xr-x 2 render render   4096 Oct 16 12:52 shims
+drwxr-xr-x 3 render render   4096 Oct 16 12:52 src
+-rw-r--r-- 1 render render    703 Oct 16 12:52 tsconfig.json
+drwxr-xr-x 2 render render   4096 Oct 17 10:48 workspace
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         387G  322G   66G  84% /
+writable

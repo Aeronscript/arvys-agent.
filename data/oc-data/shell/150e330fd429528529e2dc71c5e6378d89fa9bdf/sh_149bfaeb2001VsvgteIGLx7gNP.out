@@ -1,0 +1,12 @@
+=== père de bun (73) : y a-t-il une boucle de relance ? ===
+    PID    PPID CMD
+     73       1 bun run start
+    PID    PPID CMD
+      1       0 bash /home/render/graceful-shell-command.sh bun run start
+
+=== gestionnaires de signal du cœur ? ===
+0
+=== groupe de processus de l'agent 97 ===
+    PID    PGID    SESS CMD
+     74       1       1 node proxy-core.js
+     97       1       1 /opt/render/project/src/node_modules/@opencode/cli-linux-x64/bin/opencode serve --hostname 127.0.0.1 --port 3001

@@ -1,0 +1,6 @@
+53:const QUOTA_PATH = "/__proxy/quota.js";
+const QUOTA_PATH = "/__proxy/quota.js";
+const QRCODE_PATH = "/__proxy/qrcode.js";
+
+// ---------------------------------------------------------------------------
+// Journal annulaire + stats de spawn (diagnostics /__status)

@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	worktree = /opt/render/project/src
+
+[include]
+	path = opencode.gitconfig

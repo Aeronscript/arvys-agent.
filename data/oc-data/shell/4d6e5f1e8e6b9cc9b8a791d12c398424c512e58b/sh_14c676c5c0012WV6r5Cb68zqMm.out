@@ -1,0 +1,25 @@
+=== persistence.js : dirs restaurées ? ===
+14: *  - <workspace>              → projets importés / créés par l'utilisateur
+15: *  - ARVYS_SNAP_DIRS="cle:/chemin,cle2:/chemin2" → dossiers additionnels
+69:const CTX = { workspace: null, dirs: [] };
+138:  if (CTX.workspace) list.push({ key: "workspace", src: CTX.workspace });
+298:  CTX.workspace = opts.workspace || CTX.workspace || null;
+300:  for (const part of String(process.env.ARVYS_SNAP_DIRS || "").split(",")) {
+323:  return { ...STATS, interval_s: Math.round(INTERVAL_MS / 1000), workspace: CTX.workspace };
+
+=== proxy-core.js : mention exts/extension ? ===
+55:const EXTS_PATH = "/__proxy/exts.js";
+81:// Arvys Exts v1 — extensions client (dossier extensions/, kill switch
+82:// ARVYS_EXTS=0). Chargeur ISOLÉ : s'il manque ou plante, l'app continue
+83:// sans extensions — jamais l'inverse.
+85:let EXTS = null;
+87:  EXTS = require("./extensions/loader");
+88:  if (typeof EXTS.init === "function") EXTS.init({ userDir: path.join(WORKSPACE, ".arvys-exts") });
+89:  log(`[exts] chargeur prêt (kill switch : ${process.env.ARVYS_EXTS === "0" ? "actif" : "inactif"})`);
+91:  log(`[exts] chargeur indisponible — extensions ignorées : ${e && e.message}`);
+93:function extsBundle() {
+94:  try { return EXTS ? EXTS.bundle() : ""; } catch (e) { return ""; }
+258:const RESET_HTML = `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Arvys Code — réinitialisation</title><style>body{background:#080808;color:#dbdbdb;font:15px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;margin:0}main{max-width:440px;padding:24px}h1{color:#fff;font-size:22px;margin:0 0 10px}</style></head><body><main><h1>Arvys Code</h1><p>Réinitialisation de l'état local…</p></main><script>
+271:const HOLD_HTML = `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="5"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Arvys Code</title><style>body{background:#080808;color:#dbdbdb;font:15px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;margin:0}main{max-width:440px;padding:24px}h1{color:#fff;font-size:22px;margin:0 0 10px}p{color:#8a8a8a;margin:6px 0}a{color:#9a9a9a}</style></head><body><main><h1>Arvys Code</h1><p>Le service démarre… ou est momentanément indisponible.</p><p>Rechargez dans quelques secondes — cette page se recharge toute seule.</p><p><a href="/download">Page d'installation</a></p></main></body></html>`;
+295:        accept: "text/event-stream",
+388:// bufferise les WS). Trames : {seq, op, d(base64)} — op 1=texte, 2=binaire,

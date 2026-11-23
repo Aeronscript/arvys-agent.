@@ -1,0 +1,6 @@
+=== persistence.js : restauration/reset ? ===
+110:      return true; // inaccessible anonymement = privé (ou inexistant : le clone remontera l'erreur réelle)
+179:  await execFileP("git", ["clone", "--depth", "1", REMOTE_URL, REPO_DIR], { timeout: 45000 });
+193:    await execFileP("git", ["clone", "--depth", "1", REMOTE_URL, RST], { timeout: 45000 });
+
+=== dernières lignes de journal du cœur ===

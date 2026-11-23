@@ -1,0 +1,12 @@
+=== Cœurs en vie ===
+render        93  0.3  0.3 10059640 97504 ?      Sl   12:20   0:04 node proxy-core.js
+
+=== 1. Balise mods.js dans le HTML de prod ? ===
+<script src="/__proxy/bridge.js"
+<script src="/__proxy/pwa.js"
+<script src="/__proxy/quota.js"
+
+=== 2. Route /__proxy/mods.js : contenu réel ? ===
+HTTP 200 — type text/html — 7780 octets
+=== 3. Le JS servi contient-il le bouton ? ===
+0

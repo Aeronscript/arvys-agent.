@@ -1,0 +1,7 @@
+{
+  "name": "mods-panel",
+  "title": "Panneau Mods",
+  "version": "1.0.0",
+  "description": "Bouton 🧩 flottant ouvrant un panneau d'état du cœur Arvys (uptime, build, workspace, binaire, APK) avec actions actualiser / APK / copier le lien.",
+  "enabled": true
+}

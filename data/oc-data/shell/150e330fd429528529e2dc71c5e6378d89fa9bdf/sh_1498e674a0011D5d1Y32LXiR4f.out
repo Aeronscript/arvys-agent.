@@ -1,0 +1,15 @@
+192:function readShim(name) {
+193-  try { return fs.readFileSync(path.join(SHIMS_DIR, name), "utf8"); } catch (e) { return ""; }
+194-}
+195-const BRIDGE_JS = readShim("bridge.js");
+196-const VOICE_JS = readShim("voice.js");
+197-const PTY_SHIM_JS = readShim("pty-shim.js");
+198-const PWA_JS = readShim("pwa.js");
+199-function readSw() {
+200-  try { return fs.readFileSync(path.join(ASSETS_DIR, "sw.js"), "utf8"); } catch (e) { return readShim("sw.js"); }
+bridge.js
+pty-shim.js
+pwa.js
+quota.js
+sw.js
+voice.js

@@ -1,0 +1,9 @@
+--- fichier browse ---
+ls: cannot access '/opt/render/.local/bin': No such file or directory
+stat: cannot statx '/opt/render/.local/bin/browse': No such file or directory
+/opt/render/.local/bin/browse: cannot open `/opt/render/.local/bin/browse' (No such file or directory)
+--- répertoires de cache/install ---
+--- espace disque ---
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         387G  324G   64G  84% /
+/dev/root       387G  324G   64G  84% /tmp

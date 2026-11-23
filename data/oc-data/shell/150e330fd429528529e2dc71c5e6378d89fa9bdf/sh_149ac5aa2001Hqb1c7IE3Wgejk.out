@@ -1,0 +1,6 @@
+    PID    PPID CMD
+     74      73 node proxy-core.js
+     97      74 /opt/render/project/src/node_modules/@opencode/cli-linux-x64/bin/opencode serve --hostname 127.0.0.1 --port 3001
+--- père de 74 ---
+    PID    PPID CMD
+     73       1 bun run start

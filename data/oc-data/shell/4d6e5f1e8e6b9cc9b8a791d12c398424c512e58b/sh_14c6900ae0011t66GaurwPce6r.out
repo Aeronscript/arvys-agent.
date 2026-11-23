@@ -1,0 +1,46 @@
+=== 1. Syntaxe ext.js (le chargeur l'exclut sinon) ===
+✅ ext.js valide
+
+=== 2. manifest.json parsé ? ===
+✅ mods-panel v1.0.0 | enabled: true
+
+=== 3. Vue du chargeur (status) ===
+{
+ "enabled": true,
+ "kill_switch": null,
+ "official": {
+  "count": 2,
+  "dir": "/opt/render/project/src/extensions"
+ },
+ "user": {
+  "count": 1,
+  "dir": "/opt/render/project/src/workspace/.arvys-exts",
+  "hot_reload_s": 30
+ },
+ "count": 3,
+ "extensions": [
+  {
+   "name": "pomodoro",
+   "version": "1.0.1",
+   "description": "Minuteur 25/5 : pastille en haut à droite visible uniquement en session active, panneau d'ouverture via Actions rapides",
+   "origin": "official"
+  },
+  {
+   "name": "quick-actions",
+   "version": "1.0.1",
+   "description": "Bouton discret en haut à droite (zone de statut) avec raccourcis de prompts (expliquer, quiz, revue, traduire, résumer, pomodoro) insérés dans le composer",
+   "origin": "official"
+  },
+  {
+   "name": "mods-panel",
+   "version": "1.0.0",
+   "description": "Bouton 🧩 flottant ouvrant un panneau d'état du cœur Arvys (uptime, build, workspace, binaire, APK) avec actions actualiser / APK / copier le lien.",
+   "origin": "user"
+  }
+ ],
+ "warnings": []
+}
+
+=== 4. Bundle /__proxy/exts.js ===
+/* Arvys Exts — 3 extension(s) (officielles + utilisateur) — assemblé par le proxy */
+(function(){try{window.__ARVYS_EXTS=[{"name":"pomodoro","version":"1.0.1","description":"Minuteur 25/5 : pastille en haut à droite visible uniquement en session active, panneau d'ouverture via Actions rapides","origin":"official"},{"name":"quick-actions","version":"1.0.1","description":"Bouton discret en ha

@@ -1,0 +1,3 @@
+/opt/render/.cache/puppeteer:
+chrome
+chrome-headless-shell

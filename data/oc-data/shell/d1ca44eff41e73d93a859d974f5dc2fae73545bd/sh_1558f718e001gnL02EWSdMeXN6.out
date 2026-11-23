@@ -1,0 +1,11 @@
+/opt/render/.cache/puppeteer
+/opt/render/.cache/puppeteer/chrome
+/opt/render/.cache/puppeteer/chrome/linux-155.0.8059.79
+/opt/render/.cache/puppeteer/chrome/linux-155.0.8059.79/chrome-linux64
+/opt/render/.cache/puppeteer/chrome/155.0.8059.79-chrome-linux64.zip
+/opt/render/.cache/puppeteer/chrome-headless-shell
+/opt/render/.cache/puppeteer/chrome-headless-shell/linux-155.0.8059.79
+/opt/render/.cache/puppeteer/chrome-headless-shell/linux-155.0.8059.79/chrome-headless-shell-linux64
+---
+/opt/render/.cache/puppeteer/chrome/linux-155.0.8059.79/chrome-linux64/chrome
+/opt/render/.cache/puppeteer/chrome-headless-shell/linux-155.0.8059.79/chrome-headless-shell-linux64/chrome-headless-shell

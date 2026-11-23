@@ -1,0 +1,3 @@
+456:    if (b.ws && b.ws.readyState === 1) { try { b.ws.send(payload); } catch (e) {} }
+493:  try { if (b.ws && b.ws.readyState <= 1) b.ws.close(); } catch (e) {}
+1260:  if (err && err.code === "EADDRINUSE") {

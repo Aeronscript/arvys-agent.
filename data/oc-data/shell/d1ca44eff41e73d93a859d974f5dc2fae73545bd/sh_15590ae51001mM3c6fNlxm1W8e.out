@@ -1,0 +1,3 @@
+<string>:8: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+(2160, 3240) RGB
+min/max/mean 2 255 215.46690672153636

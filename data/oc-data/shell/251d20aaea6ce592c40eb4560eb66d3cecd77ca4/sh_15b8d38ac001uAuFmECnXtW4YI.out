@@ -1,0 +1,31 @@
+=== Endpoints /__device/* ===
+237:// /__device/mcp n'y figure JAMAIS : MCP réservé à l'agent en 127.0.0.1.
+1194:  // NOTE : /__device/mcp est volontairement ABSENT — MCP interne uniquement.
+1195:  if (/^\/__device\/(admin\/(code|devices|revoke)|pair|next|result)$/.test(u.pathname)) {
+
+=== Routes pair/next/result ===
+54:const QRCODE_PATH = "/__proxy/qrcode.js";
+144:  child.on("exit", (code) => {
+146:    st.lastExit = code;
+147:    log(`[${name}] sortie code=${code}`);
+164:const OC_EXE = process.platform === "win32" ? "opencode.exe" : "opencode";
+167:  path.join(ROOT, "node_modules", "@opencode", "cli-" + process.platform + "-" + process.arch, "bin", OC_EXE),
+168:  path.join(ROOT, "node_modules", "@opencode", "cli-" + process.platform + "-" + process.arch + "-baseline", "bin", OC_EXE),
+169:  path.join(ROOT, "node_modules", "@opencode", "cli-linux-x64", "bin", "opencode"),
+170:  path.join(ROOT, "node_modules", "@opencode", "cli-linux-x64-musl", "bin", "opencode"),
+171:  path.join(ROOT, "node_modules", "@opencode", "cli-linux-x64-baseline", "bin", "opencode"),
+172:  path.join(ROOT, "node_modules", "@opencode", "cli-linux-x64-baseline-musl", "bin", "opencode"),
+173:  path.join(ROOT, "node_modules", "@opencode", "cli", "bin", OC_EXE),
+176:  path.join(ROOT, "oc-bin", "opencode-custom"),
+177:  path.join(ROOT, "public", "oc-bin", "opencode-custom"),
+178:  path.join(ROOT, "oc-bin", "opencode-linux-x64", "bin", "opencode"),
+183:// par le proxy sur chaque requête amont (Basic opencode:<password>). Le
+187:const AGENT_AUTH = "Basic " + Buffer.from(`opencode:${AGENT_PASSWORD}`).toString("base64");
+189:try { AGENT_CONFIG_CONTENT = fs.readFileSync(path.join(ROOT, "config", "opencode.jsonc"), "utf8"); } catch (e) {}
+212:  path.join(ROOT, "apk", "arvys-code.apk"),
+213:  path.join(ROOT, "public", "arvys-apk", "arvys-code.apk"),
+228:  try { return fs.readFileSync(path.join(ASSETS_DIR, "qrcode.js"), "utf8"); } catch (e) { return ""; }
+236:// Sert la page /device (admin) et la boucle du connecteur (pair/next/result).
+596:  ["Opencode", "Arvys Code"],
+599:// Logos : les gabarits SVG « opencode » du bundle UI (wordmark héros, marque,
+624:  // v2 : les bundles ESM contiennent des identifiants nus (ex. installOpencode:{input:iI})

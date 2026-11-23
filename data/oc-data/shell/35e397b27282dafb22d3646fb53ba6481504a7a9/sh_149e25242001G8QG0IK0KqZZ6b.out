@@ -1,0 +1,17 @@
+=== plugin stats-mod ? ===
+plugin ABSENT
+
+=== @opencode/plugin installé ? ===
+paquet ABSENT
+
+=== package.json modifié ? ===
+non référencé
+
+=== git diff working tree ===
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh
+
+=== diff des 2 fichiers modifiés ===
+ .zscripts/dev.sh         | 0
+ scripts/serve_forever.sh | 0
+ 2 files changed, 0 insertions(+), 0 deletions(-)

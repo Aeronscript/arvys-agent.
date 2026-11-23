@@ -1,0 +1,13 @@
+=== 1. Syntaxe ===
+quota.js OK
+
+=== 2. PROD /__proxy/quota.js contient-il le bouton ? (lu à la volée) ===
+1
+HTTP 200 — 15822 octets — application/javascript; charset=utf-8
+
+=== 3. La page de prod charge bien quota.js ? ===
+src="/__proxy/quota.js"
+
+=== 4. Endpoints utilisés par le panneau ===
+/__status → HTTP 200
+/download → HTTP 200

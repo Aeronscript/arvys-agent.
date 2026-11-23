@@ -1,0 +1,28 @@
+6: *  - spawn + supervise le binaire ARVYS (OpenCode natif, jamais modifié) :3001
+162:const AGENT_PASSWORD = process.env.ARVYS_AGENT_PASSWORD || "arvys-local-agent";
+163:const AGENT_AUTH = "Basic " + Buffer.from(`opencode:${AGENT_PASSWORD}`).toString("base64");
+164:let AGENT_CONFIG_CONTENT = null;
+165:try { AGENT_CONFIG_CONTENT = fs.readFileSync(path.join(ROOT, "config", "opencode.jsonc"), "utf8"); } catch (e) {}
+276:        authorization: AGENT_AUTH,
+404:        Authorization: AGENT_AUTH,
+519:      const mod = await import("z-ai-web-dev-sdk");
+633:  out = out.split("/site.webmanifest").join("/manifest.json");
+649:  "/site.webmanifest": "manifest.json",
+650:  "/manifest.webmanifest": "manifest.json",
+663:  "/icons/prod/web-app-manifest-192x192.png": "icon-192.png",
+664:  "/icons/prod/web-app-manifest-512x512.png": "icon-512.png",
+670:  "/icons/dev/web-app-manifest-192x192.png": "icon-192.png",
+671:  "/icons/dev/web-app-manifest-512x512.png": "icon-512.png",
+859:          authorization: req.headers.authorization || AGENT_AUTH,
+944:  if (u.pathname.startsWith("/icons/") || u.pathname.includes("favicon") || u.pathname.includes("apple-touch-icon") || u.pathname.endsWith("webmanifest")) {
+953:    if (u.pathname.endsWith(".json") || u.pathname.endsWith(".webmanifest")) {
+1088:  if (!headers.authorization) headers.authorization = AGENT_AUTH; // v2 : API protégée par mot de passe
+1130:            body = body.replace(/href="\/site\.webmanifest"/g, 'href="/manifest.json"');
+1140:              '<meta name="apple-mobile-web-app-capable" content="yes">',
+1141:              '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">',
+1142:              '<meta name="apple-mobile-web-app-title" content="Arvys">',
+1230:    headers: { ...req.headers, host: `${UPSTREAM_HOST}:${UPSTREAM_PORT}`, ...(req.headers.authorization ? {} : { authorization: AGENT_AUTH }) },
+1263:  // Persistance : restaure discussions/projets/config AVANT de spawn l'agent
+1264:  // (sinon l'agent recrée un stockage vide). Plafonné à 15 s max — un dépôt
+1278:            OPENCODE_PASSWORD: AGENT_PASSWORD,
+1279:            ...(AGENT_CONFIG_CONTENT ? { OPENCODE_CONFIG_CONTENT: AGENT_CONFIG_CONTENT } : {}),

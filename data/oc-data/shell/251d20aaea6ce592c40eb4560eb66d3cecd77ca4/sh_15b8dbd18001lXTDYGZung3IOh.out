@@ -1,0 +1,8 @@
+=== Liste des appareils appairés (admin) ===
+{"devices":[{"id":"6a0d0787d0cbac2c","name":"2311DRN14I","created":1792536736421,"lastSeen":1792536995513,"connected":false}]}
+
+=== Code d'appairage actuel ===
+{"error":"route device inconnue"}
+
+=== Prochaine commande en attente ===
+{"error":"token invalide"}

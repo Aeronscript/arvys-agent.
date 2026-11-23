@@ -1,0 +1,15 @@
+total 32
+drwxr-xr-x 7 render render 4096 Oct  9 15:57 .
+drwxr-xr-x 1 render render 4096 Oct 17 10:59 ..
+drwxr-xr-x 3 render render 4096 Oct  9 15:57 cli
+drwxr-xr-x 3 render render 4096 Oct  9 15:57 cli-linux-x64
+drwxr-xr-x 3 render render 4096 Oct  9 15:57 cli-linux-x64-baseline
+drwxr-xr-x 3 render render 4096 Oct  9 15:57 cli-linux-x64-baseline-musl
+drwxr-xr-x 3 render render 4096 Oct  9 15:57 cli-linux-x64-musl
+
+up to date in 5s
+cli
+cli-linux-x64
+cli-linux-x64-baseline
+cli-linux-x64-baseline-musl
+cli-linux-x64-musl

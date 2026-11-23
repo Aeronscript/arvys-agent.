@@ -1,0 +1,8 @@
+service: Arvys Code
+uptime_s: 43
+node: v24.21.0
+build: E3ZnbZ6IplENxyZxM0iDW
+binary: prêt
+workspace.writable: true | entries: 0
+apk: 4 Mo
+persist.enabled: false

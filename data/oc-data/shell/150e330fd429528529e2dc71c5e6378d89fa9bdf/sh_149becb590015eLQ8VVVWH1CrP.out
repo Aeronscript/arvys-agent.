@@ -1,0 +1,14 @@
+--- keepAlive/spawn ---
+96:function keepAlive(name, cmd, args, opts = {}) {
+97-  const st = statsOf(name);
+98-  st.attempts += 1;
+99-  st.cmd = [cmd, ...args].join(" ");
+100-  let child;
+101-  try {
+102-    child = require("node:child_process").spawn(cmd, args, { cwd: opts.cwd || ROOT, stdio: ["ignore", "pipe", "pipe"], env: opts.env ? { ...process.env, ...opts.env } : undefined });
+103-  } catch (e) {
+104-    st.lastError = e && e.message;
+105-    log(`[${name}] spawn impossible : ${e && e.message}`);
+106-    return;
+107-  }
+108-  st.alive = true;

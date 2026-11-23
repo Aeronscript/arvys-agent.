@@ -1,0 +1,27 @@
+=== Trace .arvys-exts / extension dans le dépôt ===
+./proxy-core.js:82:// ARVYS_EXTS=0). Chargeur ISOLÉ : s'il manque ou plante, l'app continue
+./proxy-core.js:87:  EXTS = require("./extensions/loader");
+./proxy-core.js:88:  if (typeof EXTS.init === "function") EXTS.init({ userDir: path.join(WORKSPACE, ".arvys-exts") });
+./proxy-core.js:89:  log(`[exts] chargeur prêt (kill switch : ${process.env.ARVYS_EXTS === "0" ? "actif" : "inactif"})`);
+./proxy-core.js:935:    res.end(b || "/* arvys-exts: aucun */");
+./workspace/.opencode/command/extension.md:8:1. Emplacement : crée le dossier `.arvys-exts/<nom-court-kebab-case>/` à la racine du workspace, contenant exactement 2 fichiers :
+./extensions/loader.js:7: *  2. UTILISATEUR: <workspace>/.arvys-exts/   — créé À CHAUD (depuis le chat,
+./extensions/loader.js:8: *     commande /extension ou à la main), persisté par les instantanés du
+./extensions/loader.js:19: *  - kill switch : ARVYS_EXTS=0 → bundle vide, aucune balise injectée
+./extensions/loader.js:23: *  - ARVYS_EXTS=0            → désactive toutes les extensions (officielles + utilisateur)
+./extensions/loader.js:24: *  - ARVYS_EXTS_DIR=path     → remplace le dossier OFFICIEL (tests)
+./extensions/loader.js:32:const KILL = process.env.ARVYS_EXTS === "0";
+./extensions/loader.js:46:      dir: process.env.ARVYS_EXTS_DIR || __dirname,
+./extensions/loader.js:54:        path.join(process.env.ARVYS_WORKSPACE || path.join(__dirname, ".."), ".arvys-exts"),
+./extensions/loader.js:121:    "(function(){try{window.__ARVYS_EXTS=" + JSON.stringify(r.list) + ";}catch(e){}})();\n";
+./extensions/loader.js:132:    kill_switch: KILL ? "ARVYS_EXTS=0" : null,
+./README.md:185:| **Utilisateur** | `<workspace>/.arvys-exts/<nom>/` | **Non** — vit dans le workspace, persisté par les instantanés | **À chaud** (~30 s, sans redémarrage ni redéploiement) |
+./README.md:188:- **Mode créateur** : demandez à l'agent une nouvelle extension (ou tapez `/extension <description>` dans la session) — l'agent crée les fichiers dans `.arvys-exts/`, il suffit de recharger la page.
+./README.md:189:- **Kill switch** : `ARVYS_EXTS=0` désactive toutes les extensions (aucune balise injectée).
+
+=== Dossier présent ? ===
+workspace/.arvys-exts ABSENT
+total 24
+drwxr-xr-x 1 render render 4096 Oct 18 00:01 .
+drwxr-xr-x 1 render render 4096 Oct 18 00:01 ..
+drwxr-xr-x 1 render render 4096 Oct 18 00:01 .opencode

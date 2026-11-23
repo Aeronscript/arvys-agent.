@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Affiche Octobre Rose - Lycée Yeelen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 1080px;
+    height: 1620px;
+    overflow: hidden;
+  }
+
+  body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #FFF9FB 0%, #FDEDF3 100%);
+    color: #3A0E22;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 70px 80px 60px;
+  }
+
+  /* ---- éléments de fond discrets ---- */
+  .deco-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(225, 19, 107, 0.05);
+    z-index: 0;
+  }
+  .deco-circle.one { width: 420px; height: 420px; top: -160px; right: -140px; }
+  .deco-circle.two { width: 320px; height: 320px; bottom: -120px; left: -120px; }
+
+  .content { position: relative; z-index: 1; width: 100%; display: flex; flex-direction: column; align-items: center; }
+
+  /* ---- en-tête ---- */
+  .school {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 46px;
+  }
+  .school span {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: #A80E4E;
+    white-space: nowrap;
+  }
+  .school i { display: block; height: 2px; width: 170px; background: rgba(168, 14, 78, 0.35); }
+
+  /* ---- ruban ---- */
+  .ribbon { margin-bottom: 34px; }
+
+  /* ---- titre ---- */
+  h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 900;
+    font-size: 148px;
+    line-height: 1;
+    text-align: center;
+    letter-spacing: -2px;
+    margin-bottom: 34px;
+  }
+  h1 .rose { color: #E1136B; font-style: italic; }
+
+ 
+6164 /opt/render/project/src/workspace/affiche-yeelen.html

@@ -1,0 +1,7 @@
+opencode
+opencode2
+/opt/render/project/src/node_modules/@opencode/cli/bin/opencode.exe:1
+echo "Error: @opencode/cli's postinstall script was not run." >&2
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected string

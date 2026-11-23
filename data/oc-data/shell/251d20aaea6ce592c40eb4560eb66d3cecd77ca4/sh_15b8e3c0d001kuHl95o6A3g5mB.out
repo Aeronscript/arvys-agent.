@@ -1,0 +1,23 @@
+appairé le   : 2026-10-20 22:52:16
+vu pour la dernière fois : 2026-10-20 22:56:35
+maintenant   : 2026-10-20 23:03:31
+→ il y a 7 minutes
+
+=== Permissions/features du connecteur (conf serveur ?) ===
+4: * S'exécute dans Termux : relie l'appareil (termux-*, intent, shizuku, fichiers)
+11: *   node arvys-connect.js allow <feature> on|off
+12: *       features : files, media, intents, sms_calls, shell, shizuku
+15: * Sécurité (défauts sûrs) : files/media/intents ON, sms_calls/shell/shizuku OFF.
+17: * par l'utilisateur (`allow ... on`), conformément à la checklist de sécurité.
+31:const DEFAULT_CONF = { server: DEFAULT_SERVER, files: true, media: true, intents: true, sms_calls: false, shell: false, shizuku: false };
+67:  if (!conf[key]) return deny(`${label} est désactivé sur cet appareil. Dans Termux : node arvys-connect.js allow ${key} on`);
+89:            shizuku: which ? /rish/.test(which.output) : false,
+92:          allow: { files: !!conf.files, media: !!conf.media, intents: !!conf.intents, sms_calls: !!conf.sms_calls, shell: !!conf.shell, shizuku: !!conf.shizuku },
+103:        if (/termux-sms-send|termux-telephony-call/.test(command) && !conf.sms_calls) return deny("SMS/appels désactivés (allow sms_calls on pour activer).");
+113:        if (SMS_CALL_ACTIONS.test(String(obj.action || "") + String(obj.data || "")) && !conf.sms_calls) return deny("intent SMS/appel désactivé (allow sms_calls on).");
+127:      if (backend === "shizuku") {
+128:        const f = requireFlag(conf, "shizuku", "Shizuku (shell privilégié)");
+220:  if (cmd === "allow") {
+222:    if (!["files", "media", "intents", "sms_calls", "shell", "shizuku"].includes(feat)) return console.error("feature inconnue (files, media, intents, sms_calls, shell, shizuku)");
+243:          // `allow <feature> on|off` s'applique immédiatement, sans redémarrer.
+260:  console.error("Usage : pair | start | allow | status");

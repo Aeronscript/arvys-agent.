@@ -1,0 +1,16 @@
+=== 5. Mon widget est-il dans le bundle servi ? ===
+1
+bundle: HTTP 200 — 21493 octets
+
+=== 6. La page de prod charge-t-elle exts.js ? ===
+src="/__proxy/exts.js"
+
+=== 7. Persistance : le workspace est bien snapshoté ? ===
+{
+ "enabled": true,
+ "repo": "Aeronscript/arvys-data",
+ "lastSnapshot": null,
+ "lastRestore": null,
+ "lastError": null,
+ "snapshots": 0,
+ "snapDisabled": false,

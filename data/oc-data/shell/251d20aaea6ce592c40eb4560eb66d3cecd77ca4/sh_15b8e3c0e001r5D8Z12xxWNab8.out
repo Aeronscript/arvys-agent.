@@ -1,0 +1,4 @@
+=== Comment le gateway stocke-t-il l'état device ? ===
+168:      allowed: false,
+178:    allowed: true,
+349:      if (!q.allowed) {

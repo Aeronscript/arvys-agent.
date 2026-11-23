@@ -1,0 +1,7 @@
+=== remote git ===
+=== branche / ahead-behind ===
+## HEAD (no branch)
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh
+=== derniers commits avec dates ===
+35e397b 11:47:38 fix(core): fiabilise l'app au retour — anti-veille + patience upstream + erreurs JSON

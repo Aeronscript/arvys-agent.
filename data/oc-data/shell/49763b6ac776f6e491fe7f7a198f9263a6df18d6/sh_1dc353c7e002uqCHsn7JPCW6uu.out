@@ -1,0 +1,19 @@
+[0m
+[0;2mInstalling [0mbrowse [0;2mversion: [0m0.0.17 [0;2m(stable)[0m[0m
+#=#=#                                                                                                                                                    0.0%###                                                                        5.0%########                                                                  11.8%################                                                          23.0%######################                                                    31.4%##########################                                                37.4%###############################                                           43.6%####################################                                      50.0%##########################################                                58.5%##############################################                            65.0%#################################################                         69.4%#######################################################                   76.5%#################################################################         90.4%######################################################################## 100.0%
+
+OpenCode is running this, so browse is set up for OpenCode.
+✓ browse 0.0.17 installed
+✓ Added browse to your PATH (~/.profile). Open a new terminal to use it.
+
+Using another agent too? Add browse to it as an MCP server (stdio):
+  {
+    "mcpServers": {
+      "browse": { "command": "/opt/render/.local/bin/browse", "args": ["mcp"] }
+    }
+  }
+
+✓ Added browse to OpenCode (~/.config/opencode/opencode.json)
+
+Add browse to your browser from the Chrome Web Store: https://chromewebstore.google.com/detail/mfnicocicmmlkpjnaffgihfjhdgjkdjg
+Agent: ask the user to add browse from the Chrome Web Store. Then re-run `/opt/render/.local/bin/browse install` to finish, or call the browse status tool to check the connection.

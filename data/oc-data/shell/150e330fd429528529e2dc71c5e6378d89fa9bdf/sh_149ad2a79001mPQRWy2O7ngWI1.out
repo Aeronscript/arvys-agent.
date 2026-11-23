@@ -1,0 +1,16 @@
+37:const REPO = (process.env.ARVYS_SNAP_REPO || "").trim();
+38:const TOKEN = (process.env.ARVYS_SNAP_TOKEN || "").trim();
+39:const INTERVAL_MS = Math.max(60, parseInt(process.env.ARVYS_SNAP_INTERVAL_S || "180", 10) || 180) * 1000;
+41:  process.env.ARVYS_SNAP_URL ||
+59:const enabled = !!REMOTE_URL;
+61:  enabled,
+72:let restoreSettled = !enabled; // aucun snapshot tant que la restauration n'a pas tranché
+89:  if (process.env.ARVYS_SNAP_URL) return true; // URL personnalisée : opérateur avancé
+132:  const xdgData = process.env.XDG_DATA_HOME || path.join(home, ".local", "share");
+133:  const xdgCfg = process.env.XDG_CONFIG_HOME || path.join(home, ".config");
+187:  if (!enabled) return false;
+228:  if (!enabled || busy || STATS.snapDisabled || !restoreSettled) return false;
+269:  if (!enabled || restoreSettled) { cb(false); return; }
+290:  if (!enabled) return;
+300:  for (const part of String(process.env.ARVYS_SNAP_DIRS || "").split(",")) {
+308:  if (!enabled) {

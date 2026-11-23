@@ -1,0 +1,12 @@
+=== Dossier device/ ===
+total 28
+drwxr-xr-x 2 render render  4096 Oct 19 22:55 .
+drwxr-xr-x 1 render render  4096 Oct 19 22:55 ..
+-rw-r--r-- 1 render render 12719 Oct 19 22:55 arvys-connect.js
+
+=== Endpoint device ? ===
+236:// Sert la page /device (admin) et la boucle du connecteur (pair/next/result).
+237:// /__device/mcp n'y figure JAMAIS : MCP réservé à l'agent en 127.0.0.1.
+1178:  if (u.pathname === "/device" || u.pathname === "/device/") {
+1183:  if (u.pathname === "/device/connect.js") {
+1194:  // NOTE : /__device/mcp est volontairement ABSENT — MCP interne uniquement.

@@ -1,0 +1,10 @@
+-rw-r--r-- 1 render render   6164 Oct 19 19:51 /opt/render/project/src/workspace/affiche-yeelen.html
+-rw-r--r-- 1 render render 497715 Oct 19 19:51 /opt/render/project/src/workspace/affiche-yeelen.jpg
+-rw-r--r-- 1 render render 719742 Oct 19 19:51 /opt/render/project/src/workspace/affiche-yeelen.png
+---
+/opt/render/project/src/workspace/affiche-yeelen.png: PNG image data, 2160 x 3240, 8-bit/color RGB, non-interlaced
+/opt/render/project/src/workspace/affiche-yeelen.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 2160x3240, components 3
+---
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+ModuleNotFoundError: No module named 'PIL'

@@ -1,0 +1,9 @@
+Setup:     not installed. Run `browse install`.
+Version:   0.1.5 (/opt/render/.local/bin/browse)
+opencode:  /opt/render/project/src/node_modules/.bin/opencode
+Agents:    OpenCode (~/.config/opencode/opencode.json)
+Updates:   automatic (stable channel)
+Files:     ~/.config/browse, ~/.local/share/browse, ~/.local/state/browse, ~/.cache/browse
+Logs:      ~/.local/state/browse/logs
+
+Relay:     not running at http://127.0.0.1:19988 (it starts when an agent uses browse)

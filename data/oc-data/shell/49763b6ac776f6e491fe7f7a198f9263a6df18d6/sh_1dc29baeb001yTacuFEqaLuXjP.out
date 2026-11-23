@@ -1,0 +1,5 @@
+-rw-r--r-- 1 render render 20151 Nov 14 22:24 /tmp/opencode/browse-install.sh
+#!/bin/sh
+# Installs browse: downloads the browse binary for this computer from Anomaly's release service into ~/.local/bin
+# ($XDG_BIN_HOME when set), then hands over to `browse install`, which does the rest (PATH, your agents, pairing with your
+503 /tmp/opencode/browse-install.sh

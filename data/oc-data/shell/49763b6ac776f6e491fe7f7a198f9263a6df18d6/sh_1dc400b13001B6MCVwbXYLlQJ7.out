@@ -1,0 +1,5 @@
+-rwxr-xr-x 1 render render 134539440 Oct 26  1985 /opt/render/.local/bin/browse
+0.0.17
+--- PATH/profile ---
+2:# browse
+3:export PATH='/opt/render/.local/bin':"$PATH"

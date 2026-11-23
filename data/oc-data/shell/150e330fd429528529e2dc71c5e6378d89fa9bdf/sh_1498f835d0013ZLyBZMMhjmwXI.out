@@ -1,0 +1,43 @@
+10: *    page /download, APK, icônes, diagnostics /__status.
+57:// Journal annulaire + stats de spawn (diagnostics /__status)
+751:  if (u.pathname === "/__status") {
+ *    page /download, APK, icônes, diagnostics /__status.
+ *
+ * Fonctionne sous Node >= 22 (global WebSocket) et sous Bun.
+ * Framing HTTP strict : aucune en-tête hop-by-hop relayée, Content-Length
+ * exact sur les corps rebrandés — lisibilité garantie par tous les runtimes
+ * (le fetch Bun du miroir Next rejette les réponses chunked mal cadrées).
+ */
+"use strict";
+const http = require("node:http");
+const https = require("node:https");
+const fs = require("node:fs");
+const path = require("node:path");
+const net = require("node:net");
+const os = require("node:os");
+
+const LISTEN_PORT = parseInt(process.env.PROXY_CORE_PORT || process.env.PORT || "3000", 10);
+const UPSTREAM_HOST = "127.0.0.1";
+const UPSTREAM_PORT = parseInt(process.env.OC_PORT || "3001", 10);
+const GATEWAY_PORT = parseInt(process.env.GATEWAY_PORT || "3002", 10);
+const ROOT = __dirname;
+
+// Espace de travail utilisateur : TOUS les projets vivent ici, jamais dans les
+// sources de l'application. Sur Render (utilisateur non-root) un /workspace à
+// la racine est interdit d'écriture → défaut = <projet>/workspace (toujours
+// inscriptible). Surchargable via ARVYS_WORKSPACE.
+const WORKSPACE = path.resolve(process.env.ARVYS_WORKSPACE || path.join(ROOT, "workspace"));
+try {
+  fs.mkdirSync(WORKSPACE, { recursive: true });
+} catch (e) {
+  console.error(`[core] workspace indisponible (${e && e.message}) — le spawn se repliera sur ROOT`);
+}
+// Persistance par instantanés Git (Render gratuit) — inerte sans config.
+const PERSIST = require("./persistence");
+
+// Chemins publics des couches embarquées
+const BRIDGE_PATH = "/__proxy/bridge.js";
+const VOICE_PATH = "/__proxy/voice.js";
+const ASR_PATH = "/__proxy/asr";
+const EVENTS_PATH = "/__proxy/events";
+const PTY_BRIDGE = "/__ptybridge";

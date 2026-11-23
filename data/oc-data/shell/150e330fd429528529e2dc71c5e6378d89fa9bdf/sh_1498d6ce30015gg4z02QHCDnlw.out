@@ -1,0 +1,8 @@
+--- HTML UI served by core ---
+216:const DOWNLOAD_HTML = readPage("download.html");
+217:const OFFLINE_HTML = readPage("offline.html");
+218:const DESKTOP_BLOCK_HTML = readPage("desktop-block.html");
+696:  if (ext === ".html") return "text/html; charset=utf-8";
+980:    res.end(readPage("download.html"));
+985:  if (u.pathname === "/offline.html") {
+992:  if (u.pathname === "/desktop-block.html") {

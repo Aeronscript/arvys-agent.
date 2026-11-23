@@ -1,0 +1,13 @@
+=== 1. Shim servi ? ===
+HTTP 200 — 7566 octets — type application/javascript; charset=utf-8
+=== 2. Contenu = mon code ? ===
+      1 /__status
+      2 Mods — état du cœur
+      1 arvys-mods-btn
+=== 3. Script injecté dans la page ? ===
+<script src="/__proxy/bridge.js"
+<script src="/__proxy/pwa.js"
+<script src="/__proxy/quota.js"
+<script src="/__proxy/mods.js"
+=== 4. Syntaxe du JS servi ===
+JS servi valide

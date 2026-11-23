@@ -1,0 +1,45 @@
+45:const BRIDGE_PATH = "/__proxy/bridge.js";
+52:const PWA_PATH = "/__proxy/pwa.js";
+53:const QUOTA_PATH = "/__proxy/quota.js";
+211:function readPage(name) {
+216:const DOWNLOAD_HTML = readPage("download.html");
+217:const OFFLINE_HTML = readPage("offline.html");
+218:const DESKTOP_BLOCK_HTML = readPage("desktop-block.html");
+841:  if (u.pathname === BRIDGE_PATH) {
+895:  if (u.pathname === PWA_PATH) {
+900:  if (u.pathname === QUOTA_PATH) {
+980:    res.end(readPage("download.html"));
+1143:              `<script src="${BRIDGE_PATH}"></script>`,
+1144:              `<script src="${PWA_PATH}"></script>`,
+1145:              `<script src="${QUOTA_PATH}"></script>`,
+--- bridge script sample ---
+(function(){
+if(window.__ocBridgeDone)return;window.__ocBridgeDone=1;
+var realFetch=window.fetch.bind(window);window.__ocRealFetch=realFetch;
+function install(){
+ if(window.__ocBridgeInstalled)return;window.__ocBridgeInstalled=1;
+ console.log('[oc-bridge] actif : /api/event servi en flux synthétique alimenté par long-polling JSON (contournement passerelle qui bufferise le SSE)');
+ window.fetch=function(input,init){
+  try{
+   var url=typeof input==='string'?input:(input&&input.url)||'';
+   var method=((init&&init.method)||(input&&input.method)||'GET').toUpperCase();
+   if(method==='GET'&&url.indexOf('/api/event')!==-1&&url.indexOf('__proxy')===-1){
+     return synthetic(init);
+   }
+  }catch(e){}
+  return realFetch(input,init);
+ };
+}
+function synthetic(init){
+ var enc=new TextEncoder();
+ var stopped=false;
+ var localCtrl=new AbortController();
+ var signal=init&&init.signal;
+ if(signal){
+  if(signal.aborted)stopped=true;
+  else signal.addEventListener('abort',function(){stopped=true;try{localCtrl.abort()}catch(e){}});
+ }
+ var stream=new ReadableStream({
+  start:function(ctrl){
+   var hello={id:'evt_shim_'+Date.now().toString(36),type:'server.connected',data:{}};
+   ctrl.enqueue(enc.encode('data: '+JSON.stringify(hello)+'\n\n'));

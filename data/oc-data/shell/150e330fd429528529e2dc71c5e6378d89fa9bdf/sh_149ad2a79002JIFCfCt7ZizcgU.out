@@ -1,0 +1,26 @@
+    try { socket.write(lines.join("\r\n") + "\r\n\r\n"); } catch (e) {}
+    ur.pipe(socket);
+    socket.on("error", () => { try { ur.destroy(); } catch (e) {} });
+  });
+  up.on("error", () => socket.destroy());
+  up.end();
+  if (head.length) up.write(head);
+});
+
+server.on("error", (err) => {
+  if (err && err.code === "EADDRINUSE") {
+    console.error(`[core] :${LISTEN_PORT} déjà occupé — une instance tourne déjà, sortie silencieuse`);
+    process.exit(0);
+  }
+  console.error(`[core] erreur serveur: ${err && err.message}`);
+});
+
+const LISTEN_HOST = process.env.ARVYS_LAN === "0" ? "127.0.0.1" : "0.0.0.0";
+server.listen(LISTEN_PORT, LISTEN_HOST, () => {
+  log(`ARVYS CORE prêt sur ${LISTEN_HOST}:${LISTEN_PORT} (LAN: ${LAN_URL}) -> ARVYS ${UPSTREAM_HOST}:${UPSTREAM_PORT} | passerelle :${GATEWAY_PORT} | assets ${ASSETS_DIR}`);
+  // Persistance : restaure discussions/projets/config AVANT de spawn l'agent
+  // (sinon l'agent recrée un stockage vide). Plafonné à 15 s max — un dépôt
+  // non configuré ou injoignant ne bloque jamais le démarrage.
+  PERSIST.init({ workspace: WORKSPACE });
+  PERSIST.whenReady(() => {
+    // Spawns supervisés (mode preview : pas de spawn si port déjà occupé)

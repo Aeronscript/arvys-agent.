@@ -1,0 +1,63 @@
+  if (u.pathname === "/device" || u.pathname === "/device/") {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+    res.end(readPage("device-pair.html"));
+    return;
+  }
+  if (u.pathname === "/device/connect.js") {
+    const f = path.join(ROOT, "device", "arvys-connect.js");
+    let buf;
+    try { buf = fs.readFileSync(f); } catch (e) {
+      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }); res.end("connecteur indisponible"); return;
+    }
+    res.writeHead(200, { "Content-Type": "application/javascript; charset=utf-8", "Cache-Control": "no-store", "Content-Length": buf.length });
+    res.end(buf);
+    return;
+  }
+  // Relais vers le gateway (interne) : admin (page) + boucle connecteur.
+  // NOTE : /__device/mcp est volontairement ABSENT — MCP interne uniquement.
+  if (/^\/__device\/(admin\/(code|devices|revoke)|pair|next|result)$/.test(u.pathname)) {
+    deviceRelay(req, res);
+    return;
+  }
+
+  // Page hors-ligne (Travail A5)
+  if (u.pathname === "/offline.html") {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+    res.end(OFFLINE_HTML);
+    return;
+  }
+
+  // Page de blocage desktop (Travail C1)
+  if (u.pathname === "/desktop-block.html") {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+    res.end(DESKTOP_BLOCK_HTML);
+    return;
+  }
+
+  // APK Android (téléchargement réel direct + alias)
+  if (
+    u.pathname === "/apk/arvys-code.apk" ||
+    u.pathname === "/download/arvys-code.apk" ||
+    u.pathname === "/arvys-code.apk" ||
+    u.pathname === "/download/apk" ||
+    u.pathname.startsWith("/apk/")
+  ) {
+    if (u.pathname.endsWith(".apk") || u.pathname === "/download/apk") { serveApk(res); return; }
+  }
+
+  // ARVYS DESKTOP : bundle complet (agent LOCAL sur le PC de l'utilisateur)
+  if (u.pathname === "/download/arvys-desktop.zip" || u.pathname === "/download/desktop") {
+    serveDesktopZip(res);
+    return;
+  }
+
+  // ------------------------------------------------------------------
+  // Verrou workspace : tout chemin hors de l'espace utilisateur est
+  // RÉÉCRIT vers le workspace (query OU corps JSON) — les .env, clés et
+  // sources de l'app restent inaccessibles. Ancien comportement (refus
+  // 403) remplacé par une redirection transparente : l'app envoie parfois
+  // le répertoire racine du serveur (projet mémorisé par le navigateur)
+  // et un refus sec rendait l'interface inutilisable (0 conversation
+  // possible). Tout est désormais scotché au workspace, sans erreur.
+  // ARVYS_LOCK=0 pour désactiver (dépannage uniquement).
+  // ------------------------------------------------------------------

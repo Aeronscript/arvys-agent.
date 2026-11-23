@@ -1,0 +1,27 @@
+=== Provenance : proxy-core.js à 12:19 — quoi ? ===
+commit 35e397b27282dafb22d3646fb53ba6481504a7a9
+Author: Z User <z@container>
+Date:   Sat Oct 17 11:47:38 2026 +0000
+
+    fix(core): fiabilise l'app au retour — anti-veille + patience upstream + erreurs JSON
+    
+    1. Anti-veille : ping discret /__status toutes les 10 min (RENDER_EXTERNAL_URL)
+       -> l'instance gratuite ne s'endort plus ; finis les 500/404/'message non
+       envoyé' au retour après 15 min d'inactivité. ARVYS_KEEPALIVE=0 pour désactiver.
+    2. Patience upstream : quand l'app n'écoute pas encore (boot/redéploiement),
+       les requêtes rejouables (sans corps ou corps bufferisé) patientent jusqu'à
+       25 s au lieu d'un échec sec.
+    3. Erreurs 502 en JSON propre pour les appels /api (l'app cliente affiche un
+       vrai message au lieu d'un statut inattendu).
+
+
+=== 2 fichiers modifiés (mode seule ?) ===
+diff --git a/.zscripts/dev.sh b/.zscripts/dev.sh
+old mode 100644
+new mode 100755
+diff --git a/scripts/serve_forever.sh b/scripts/serve_forever.sh
+old mode 100644
+new mode 100755
+
+=== plug-in .opencode présent ? ===
+.opencode ABSENT

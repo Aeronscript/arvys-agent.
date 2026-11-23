@@ -1,0 +1,3 @@
+lrwxrwxrwx 1 render render 33 Oct 16 12:53 node_modules/.bin/opencode -> ../@opencode/cli/bin/opencode.exe
+lrwxrwxrwx 1 render render 33 Oct 16 12:53 node_modules/.bin/opencode2 -> ../@opencode/cli/bin/opencode.exe
+node_modules/.bin/opencode2: symbolic link to ../@opencode/cli/bin/opencode.exe

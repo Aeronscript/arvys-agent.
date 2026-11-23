@@ -1,0 +1,6 @@
+https://registry.npmjs.org/
+package.json:21:    "@opencode/plugin": "^2.0.32",
+package-lock.json:19:        "@opencode/plugin": "^2.0.32",
+package-lock.json:1836:    "node_modules/@opencode/plugin": {
+package-lock.json:1838:      "resolved": "https://registry.npmjs.org/@opencode/plugin/-/plugin-2.0.32.tgz",
+https://registry.npmjs.org/@opencode/plugin/-/plugin-2.0.32.tgz

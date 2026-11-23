@@ -1,0 +1,7 @@
+mods.js → HTTP 200 (7780 octets)
+--- script injecté dans la page ? ---
+<script src="/__proxy/bridge.js"
+<script src="/__proxy/pwa.js"
+<script src="/__proxy/quota.js"
+--- le code du bouton est-il servi ? ---
+0

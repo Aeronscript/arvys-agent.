@@ -1,0 +1,24 @@
+HOME=/opt/render  USER=render  PWD=/opt/render/project/src/workspace
+--- .local/bin ---
+ls: cannot access '/opt/render/.local/bin': No such file or directory
+--- .profile ---
+cat: /opt/render/.profile: No such file or directory
+--- opencode.json ---
+{
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/opt/render/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "~",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
+}

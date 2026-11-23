@@ -1,0 +1,42 @@
+total 1228
+drwxr-xr-x 1 render render   4096 Nov  1 12:44 .
+drwxr-xr-x 1 render render   4096 Oct 24 16:24 ..
+drwxr-xr-x 3 render render   4096 Nov  1 12:44 .arvys-exts
+drwxr-xr-x 1 render render   4096 Oct 24 16:24 .opencode
+-rw-r--r-- 1 render render   6164 Nov  1 12:44 affiche-yeelen.html
+-rw-r--r-- 1 render render 497715 Nov  1 12:44 affiche-yeelen.jpg
+-rw-r--r-- 1 render render 719742 Nov  1 12:44 affiche-yeelen.png
+---ROOT---
+total 312
+drwxr-xr-x  1 render render  4096 Oct 24 16:24 .
+drwxr-xr-x  1 render render  4096 Oct 24 16:25 ..
+drwxr-xr-x  1 render render  4096 Nov  1 12:44 .git
+drwxr-xr-x  3 render render  4096 Oct 24 16:24 .github
+-rw-r--r--  1 render render   727 Oct 24 16:24 .gitignore
+drwx------  7 render render  4096 Oct 24 16:25 .next
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 .zscripts
+-rw-r--r--  1 render render 13258 Oct 24 16:24 README.md
+drwxr-xr-x  3 render render  4096 Oct 24 16:24 android-app
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 apk
+drwxr-xr-x  3 render render  4096 Oct 24 16:24 arvys-assets
+-rw-r--r--  1 render render  8966 Oct 24 16:24 arvys-brand-logos.js
+drwxr-xr-x  6 render render  4096 Oct 24 16:24 arvys-cloud
+-rw-r--r--  1 render render 24052 Oct 24 16:24 bun.lock
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 config
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 desktop
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 device
+drwxr-xr-x  3 render render  4096 Oct 24 16:24 docs
+drwxr-xr-x  3 render render  4096 Oct 24 16:24 extensions
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 gateway
+-rw-r--r--  1 render render   288 Oct 24 16:24 next-env.d.ts
+-rw-r--r--  1 render render   174 Oct 24 16:24 next.config.ts
+drwxr-xr-x 30 render render  4096 Oct 24 16:24 node_modules
+-rw-r--r--  1 render render 52525 Oct 24 16:24 package-lock.json
+-rw-r--r--  1 render render   618 Oct 24 16:24 package.json
+-rw-r--r--  1 render render 12944 Oct 24 16:24 persistence.js
+-rw-r--r--  1 render render 73978 Oct 24 16:24 proxy-core.js
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 scripts
+drwxr-xr-x  2 render render  4096 Oct 24 16:24 shims
+drwxr-xr-x  3 render render  4096 Oct 24 16:24 src
+-rw-r--r--  1 render render   703 Oct 24 16:24 tsconfig.json
+drwxr-xr-x  1 render render  4096 Nov  1 12:44 workspace

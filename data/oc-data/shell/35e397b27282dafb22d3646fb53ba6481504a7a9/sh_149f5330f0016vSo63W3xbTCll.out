@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Content-Type: application/javascript; charset=utf-8
+Cache-Control: no-store, must-revalidate
+---
+=== État git (mes changements sont non committés = vulnérables à un reset) ===
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh
+ M shims/quota.js

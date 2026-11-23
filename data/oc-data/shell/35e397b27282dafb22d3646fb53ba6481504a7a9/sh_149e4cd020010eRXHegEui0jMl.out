@@ -1,0 +1,15 @@
+=== Le cœur lit-il quota.js à CHAQUE requête (readShim) ? ===
+902:    res.end(readShim("quota.js"));
+
+=== Historique : mon fichier mods.js dans git ? ===
+35e397b fix(core): fiabilise l'app au retour — anti-veille + patience upstream + erreurs JSON
+ M .zscripts/dev.sh
+ M scripts/serve_forever.sh
+
+=== shims/quota.js est-il tracké ? ===
+shims/bridge.js
+shims/pty-shim.js
+shims/pwa.js
+shims/quota.js
+shims/sw.js
+shims/voice.js

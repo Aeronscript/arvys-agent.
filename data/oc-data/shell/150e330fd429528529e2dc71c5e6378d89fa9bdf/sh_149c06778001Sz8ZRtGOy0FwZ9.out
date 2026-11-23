@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+
+# As a convenience to users who don't use `exec` for proper signal handling,
+# this script runs the given user command and forwards signals to the resulting
+# shell, as well as any children spawned via that shell. If the user command
+# performs an `exec` (explicitly, or implicitly if the command is a
+# non-compound statement), we don't want to make any assumptions, so we'll only
+# forward signals directly to the exec'ed process.
+#
+# It's unclear if this complexity is worth it -- it only helps users who have
+# a compound run command that doesn't make use of a shell script. If they
+# move their compound command to a shell script, or already use one, they're
+# going to have to use `exec` anyway (and it might be confusing to move a
+# compound command exactly as-is into a shell script and have the magic signal
+# forwarding stop working).
+
+# Adapted from https://unix.stackexchange.com/questions/146756/forward-sigterm-to-child-in-bash/444676#444676
+prep_term() {
+  unset term_child_pid
+  unset term_kill_needed
+  trap 'handle_term' TERM INT
+}
+
+handle_term() {
+  if [[ "${term_child_pid}" ]]; then
+    term_kill
+  else
+    term_kill_needed="yes"
+  fi
+}
+
+wait_term() {
+  term_child_pid=$!
+  if [[ "${term_kill_needed}" ]]; then
+    term_kill
+  fi
+  # The first wait can get interrupted by a signal. The second one will
+  # always wait for the pid to finish (details at link above).
+  wait ${term_child_pid} 2> /dev/null
+  trap - TERM INT
+  wait ${term_child_pid} 2> /dev/null
+}
+
+term_kill() {
+  pids="$term_child_pid"
+  child_cmd="$(ps -o command= "$term_child_pid")"
+  # If the actual child cmd is the same as what we originally ran, add its
+  # child pids since we know they were spawned by bash, which doesn't forward
+  # signals. Otherwise, an `exec` must have occurred, and we can't make any
+  # assumptions.
+  if [[ "$child_cmd" == "${bash_cmd[*]}" ]]; then
+    pids="$pids $(pgrep -P "${term_child_pid}" 2> /dev/null)"
+  fi
+
+  # $pids needs to remain unquoted for word-splitting
+  # shellcheck disable=SC2086
+  kill -TERM $pids 2> /dev/null
+}
+
+bash_cmd=(bash -c -- "$*")
+=== package.json start ===
+7:    "dev": "node proxy-core.js",
+9:    "start": "node proxy-core.js",

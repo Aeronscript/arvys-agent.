@@ -1,0 +1,16 @@
+--- cache ---
+total 16
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 .
+drwxrwxrwt 1 render render 4096 Nov 14 22:55 ..
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 opencode
+/opt/render/.local/share:
+total 12
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 .
+drwxr-xr-x 4 render render 4096 Nov 14 22:55 ..
+drwxr-xr-x 7 render render 4096 Nov 14 22:55 opencode
+
+/opt/render/.local/state:
+total 12
+drwxr-xr-x 3 render render 4096 Nov 14 22:55 .
+drwxr-xr-x 4 render render 4096 Nov 14 22:55 ..
+drwxr-xr-x 3 render render 4096 Nov 14 22:57 opencode
