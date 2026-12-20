@@ -422,20 +422,10 @@ class MainActivity : FlutterActivity() {
 
     private fun containsWakeWord(text: String): Boolean {
         val lower = text.lowercase()
-        return lower.contains("jarvis") ||
-               lower.contains("javis") ||
-               lower.contains("jervis") ||
-               lower.contains("jarves") ||
-               lower.contains("jarvice") ||
-               lower.contains("charvis") ||
-               lower.contains("travis") ||
-               lower.contains("service") ||
-               lower.contains("davis") ||
-               lower.contains("davies") ||
-               lower.contains("harvest") ||
-               lower.contains("jarvi") ||
-               lower.contains("google") ||
-               lower.contains("j.a.r.v.i.s")
+        return lower.contains("arvys") ||
+               lower.contains("arvis") ||
+               lower.contains("a r v y s") ||
+               lower.contains("a r v i s")
     }
 
     private fun safeCancelAndDestroy() {
@@ -667,6 +657,7 @@ class MainActivity : FlutterActivity() {
             putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
             putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, packageName)
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "fr-FR")
             putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 3000L)
             putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 2500L)
             putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_MINIMUM_LENGTH_MILLIS, 100L)
@@ -825,7 +816,7 @@ class MainActivity : FlutterActivity() {
                         if (service == null) {
                             result.error(
                                 "SERVICE_OFF",
-                                "PrivateAgent accessibility service is not enabled",
+                                "Arvys accessibility service is not enabled",
                                 null
                             )
                         } else {
@@ -841,7 +832,7 @@ class MainActivity : FlutterActivity() {
                         if (service == null) {
                             result.error(
                                 "SERVICE_OFF",
-                                "PrivateAgent accessibility service is not enabled",
+                                "Arvys accessibility service is not enabled",
                                 null
                             )
                         } else {

@@ -417,7 +417,7 @@ $dump
 
 User Question: "$query"
 
-Explain clearly and concisely in natural spoken English (2 to 3 sentences) what is on the screen and what the user can do next. Always address the user as "sir".
+Explain clearly and concisely in French, natural et conversationnel (2 à 3 phrases), ce qui est visible à l'écran et ce que l'utilisateur peut faire ensuite. Address the user politely as "sir".
 ''';
 
     try {

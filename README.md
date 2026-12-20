@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Arvys (PrivateAgent)
+# ⚡ Arvys
 
 ### **Autonomous, Self-Evolving On-Device AI Assistant & Android UI Automation Agent**
 *Architected and Engineered with Precision by **Abuzar***
@@ -27,7 +27,7 @@
 
 ## 🌟 System Overview
 
-**Arvys** (PrivateAgent) is an autonomous, on-device AI assistant, system automation framework, and cybernetic operating HUD for Android, architected and built by **Abuzar**. 
+**Arvys** is an autonomous, on-device AI assistant, system automation framework, and cybernetic operating HUD for Android, architected and built by **Abuzar**. 
 
 Unlike conventional voice assistants that merely return web searches or canned voice responses, Arvys acts as a true autonomous operator on your smartphone. By coupling on-device accessibility inspection, native sensor hardware access, multimodal machine vision, and OpenAI-compatible LLM backends (cloud or 100% offline via Ollama), Arvys can:
 

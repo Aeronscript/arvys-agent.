@@ -100,7 +100,7 @@ class VoiceService {
     try {
       switch (profile) {
         case 'friday':
-          await _tts.setLanguage('en-IE');
+          await _tts.setLanguage('fr-FR');
           await _tts.setPitch(1.05);
           await _tts.setSpeechRate(0.52);
           break;
@@ -119,9 +119,10 @@ class VoiceService {
           await _tts.setPitch(1.10);
           await _tts.setSpeechRate(0.52);
           break;
+        case 'fr-FR-HenriNeural':
         case 'paul':
         default:
-          await _tts.setLanguage('en-GB');
+          await _tts.setLanguage('fr-FR');
           await _tts.setPitch(0.86);
           await _tts.setSpeechRate(0.48);
 
@@ -132,18 +133,12 @@ class VoiceService {
                 if (v is Map) {
                   final name = (v['name'] ?? '').toString().toLowerCase();
                   final locale = (v['locale'] ?? '').toString().toLowerCase();
-                  if (locale.contains('en-gb') || locale.contains('en_gb')) {
-                    if (name.contains('gbd') ||
-                        name.contains('gbb') ||
-                        name.contains('male') ||
-                        name.contains('-r-') ||
-                        name.contains('language') && name.contains('b')) {
-                      await _tts.setVoice({
-                        'name': v['name'].toString(),
-                        'locale': v['locale'].toString(),
-                      });
-                      break;
-                    }
+                  if (locale.contains('fr-fr') || locale.contains('fr_fr')) {
+                    await _tts.setVoice({
+                      'name': v['name'].toString(),
+                      'locale': v['locale'].toString(),
+                    });
+                    break;
                   }
                 }
               }
