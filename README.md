@@ -537,3 +537,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 Architected, designed, and engineered by **Abuzar**. All rights reserved.
 
 *Built for privacy enthusiasts, power users, and anyone who ever dreamed of carrying a genuine, autonomous Arvys in their pocket.*
+# build trigger
